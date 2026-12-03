@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aftertone — 음악 커뮤니티</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="mast"><a href="#top" class="brand">aftertone<span>.</span></a><nav aria-label="주 메뉴"><a href="#feed">커뮤니티</a><a href="#playlist">플레이리스트</a></nav><time id="clock" aria-label="서울 시각"></time></header>
+<main id="top">
+  <section class="hero" aria-labelledby="headline">
+    <canvas aria-hidden="true"></canvas>
+    <div class="intro"><h1 id="headline">음악은<br>계속된다.</h1><p>함께 듣고, 좋아하는 소리를 기록하는 곳.</p><a class="action" href="#feed">커뮤니티 둘러보기 <span aria-hidden="true">↓</span></a></div>
+    <span class="hero-label" aria-hidden="true">AFTERTONE / SEOUL</span>
+  </section>
+  <div class="columns">
+    <section id="feed" aria-labelledby="feed-title">
+      <div class="heading"><h2 id="feed-title">커뮤니티</h2><span>내 브라우저에 저장</span></div>
+      <div class="filters" role="group" aria-label="게시물 분류"></div>
+      <div id="entries" aria-live="polite"></div>
+      <details id="composer"><summary>글 쓰기</summary>
+        <form id="post-form">
+          <div class="fields"><label>닉네임<input name="author" maxlength="24" placeholder="익명"></label><label>분류<select name="category"></select></label></div>
+          <label>내용<textarea name="body" required maxlength="600" rows="3"></textarea></label>
+          <label>링크 <small>(선택)</small><input name="url" type="url" placeholder="https://"></label>
+          <button class="action">게시하기</button><p class="error" role="status"></p>
+        </form>
+      </details>
+    </section>
+    <aside id="playlist" aria-labelledby="playlist-title">
+      <div class="heading"><h2 id="playlist-title">플레이리스트</h2><span id="count"></span></div>
+      <ol id="tracks" aria-live="polite"></ol>
+      <details><summary>곡 링크 추가</summary><form id="track-form">
+        <label>곡 제목<input name="title" required maxlength="100"></label>
+        <label>음악 링크<input name="url" type="url" required placeholder="https://"></label>
+        <button class="action">추가하기</button><p class="error" role="status"></p>
+      </form></details>
+    </aside>
+  </div>
+</main>
+<footer><a href="#top" class="brand">aftertone<span>.</span></a><span>팬 커뮤니티 데모</span></footer>
+</body>
+</html>
